@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#efe7da" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1b211e" media="(prefers-color-scheme: dark)">
+  <title>Privacy Policy — Cosplay Organizer</title>
+  <style>
+    :root {
+      --bg: #f6f3ec;
+      --fg: #2f3a34;
+      --muted: #67716a;
+      --accent: #56786a;
+      --accent-strong: #3f5f52;
+      --tint: #e4ece5;
+      --sand: #efe7da;
+      --card: #fcfbf8;
+      --line: #e3ddd1;
+      --shadow: 0 1px 2px rgba(47, 58, 52, .04), 0 8px 24px rgba(47, 58, 52, .06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1b211e;
+        --fg: #e3e6df;
+        --muted: #a3aca4;
+        --accent: #9dbaa9;
+        --accent-strong: #b9d1c2;
+        --tint: #26302b;
+        --sand: #222a25;
+        --card: #212824;
+        --line: #303a34;
+        --shadow: 0 8px 24px rgba(0, 0, 0, .25);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 600; }
+    a { color: var(--accent-strong); text-underline-offset: .2em; }
+
+    header {
+      background:
+        radial-gradient(700px 300px at 85% -20%, var(--tint), transparent 65%),
+        var(--sand);
+      padding: 3.5rem 1.5rem 3rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.2rem; }
+    header .updated { color: var(--muted); font-size: .9rem; margin-top: .4rem; }
+    main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+    h2 { margin: 2rem 0 .5rem; font-size: 1.3rem; color: var(--accent-strong); }
+    p, li { margin-bottom: .6rem; }
+    ul { padding-left: 1.25rem; }
+    li::marker { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Cosplay Organizer — last updated 7 December 2026</p>
+  </header>
+  <main>
+
+    <p>Cosplay Organizer is built to be private by design. The short version:
+       <strong>the app does not collect, transmit or share any personal data.
+       Everything you enter stays on your device</strong>, unless you
+       yourself move it to another device (see <em>Backups</em> and
+       <em>Moving to a new phone</em> below). Even then it never passes
+       through us or any third party.</p>
+
+    <h2>Data storage</h2>
+    <ul>
+      <li>All data you enter (cosplays, photos, notes, events, settings) is
+          stored locally on your device in an <strong>encrypted
+          database</strong>. The encryption key is kept in your device's
+          secure keystore.</li>
+      <li>Nothing is uploaded to us or to any third party. The app has no
+          server, no user accounts and no cloud sync.</li>
+    </ul>
+
+    <h2>Photos</h2>
+    <p>When you attach pictures, the app asks for access to your photo
+       library. Selected pictures are copied into the app's private, local
+       storage and are used only to display them inside the app. They only
+       leave your device inside a backup you export or a phone-to-phone
+       transfer you start yourself.</p>
+
+    <h2>Backups</h2>
+    <p>You can export a backup file of your data. This happens only when you
+       choose to, and you decide where the file goes (e.g. which app you
+       share it with). When exporting you can set a password, which encrypts
+       the backup file (AES); without the password the file cannot be
+       opened. Backups exported without a password contain your data in
+       readable form — treat those carefully.</p>
+
+    <h2>Moving to a new phone</h2>
+    <p>You can send all your data directly to another phone running the app
+       (<em>Export &rarr; Phone nearby</em>). This only works when both
+       phones are on the same local network (e.g. the same Wi-Fi):</p>
+    <ul>
+      <li>The old phone shows a QR code; the new phone scans it with its
+          camera and connects straight to the old phone over the local
+          network. No server, cloud or internet service is involved.</li>
+      <li>The connection is encrypted (TLS), and the QR code contains a
+          one-time code and the fingerprint of the sending phone, so only the
+          phone that scanned it can receive the data, and it only accepts
+          data from the phone whose code it scanned.</li>
+      <li>The transfer only runs while the QR screen is open; closing it or
+          pressing Cancel stops it immediately.</li>
+    </ul>
+    <p>This is why the app has the Android <strong>internet</strong>
+       permission: it is used solely for this local phone-to-phone
+       connection. The <strong>camera</strong> is used only to scan these QR
+       codes; no pictures are taken or stored.</p>
+    <p>When you use Android's own phone-to-phone copy (such as Samsung Smart
+       Switch), the key of the encrypted database is copied along so your
+       data opens on the new phone. That key is never included in cloud
+       backups.</p>
+
+    <h2>Analytics, ads and tracking</h2>
+    <p>The app contains <strong>no advertising, no analytics services and no
+       tracking</strong> of any kind.</p>
+
+    <h2>Children</h2>
+    <p>The app does not collect data from anyone, including children.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If a future version of the app changes any of the above (for example,
+       adding optional cloud sync), this policy will be updated first and the
+       change will be clearly communicated in the app's release notes.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy or the app:
+       <strong>[CONTACT-EMAIL]</strong></p>
+
+    <p style="margin-top:2rem"><a href="index.html">&larr; Back</a></p>
+  </main>
+</body>
+</html>
