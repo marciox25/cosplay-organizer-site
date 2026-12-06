@@ -29,11 +29,9 @@ database on the device.
 - **Encrypted backups** — one file with everything, optionally protected
   with a password (AES), shareable between devices.
 
-## Before publishing
+## Contact
 
-- [ ] Replace `[CONTACT-EMAIL]` in `privacy.html` with the support email you
-      want shown publicly (for a company account, a company address like
-      `support@yourcompany.be` is best).
+gab.solutions.be@gmail.com (shown in the privacy policy and on the Play listing).
 
 ## Publish on GitHub Pages
 
